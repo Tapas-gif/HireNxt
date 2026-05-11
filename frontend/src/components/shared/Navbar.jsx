@@ -53,7 +53,6 @@ const Navbar = () => {
                                 <li><Link to="/" className="hover:text-[#F83002] transition-colors">Home</Link></li>
                                 <li><Link to="/jobs" className="hover:text-[#F83002] transition-colors">Jobs</Link></li>
                                 <li><Link to="/browse" className="hover:text-[#F83002] transition-colors">Browse</Link></li>
-                                <li><Link to="/chat" className="hover:text-[#F83002] transition-colors">Chat-Bot</Link></li>
                             </>
                         )}
                     </ul>
